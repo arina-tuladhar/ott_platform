@@ -1,0 +1,13 @@
+ottenv/
+media/
+# Virtual Environment
+OTT/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env

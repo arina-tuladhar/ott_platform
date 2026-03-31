@@ -1,0 +1,141 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #111;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.subscription-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #1c1c1e;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.subscription-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #00aaff;
+}
+
+.subscription-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.subscription-link {
+  display: inline-block;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.subscription-link:hover {
+  background-color: #0056b3;
+  transform: translateY(-5px);
+}
+
+.plan-card {
+  display: inline-block;
+  width: 45%;
+  margin: 20px;
+  background-color: #0c34488c;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+/* Container for messages */
+.messages {
+  position: fixed; /* Fixed positioning to stay at the top right */
+  top: 10px; /* Distance from the top */
+  right: 10px; /* Distance from the right */
+  z-index: 1000; /* Ensure it's on top of other elements */
+}
+
+/* Individual alert messages */
+.alert {
+  padding: 15px;
+  margin-bottom: 10px; /* Space between messages */
+  border: 1px solid transparent;
+  border-radius: 4px;
+  opacity: 0; /* Initially hidden for fade-in effect */
+  animation: fadeIn 0.5s forwards, fadeOut 0.5s 2.0s forwards; /* Fade in and then fade out */
+}
+
+/* Success message styling */
+.alert-success {
+  color: #3c763d;
+  background-color: #dff0d8;
+  border-color: #d6e9c6;
+}
+
+/* Error message styling */
+.alert-error {
+  color: #a94442;
+  background-color: #f2dede;
+  border-color: #ebccd1;
+}
+
+/* Info message styling */
+.alert-info {
+  color: #31708f;
+  background-color: #d9edf7;
+  border-color: #bce8f1;
+}
+
+/* Warning message styling */
+.alert-warning {
+  color: #8a6d3b;
+  background-color: #fcf8e3;
+  border-color: #faebcc;
+}
+
+/* Animation for fade-in effect */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Animation for fade-out effect */
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0;
+  display: none; }
+}
+
+
+.back-to-dash {
+  display: inline-block;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 30px;
+  margin-top: auto;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.subscribe-btn {
+  display: inline-block;
+  background-color: #007bff;
+}
+
+/* button[type="submit"] {
+cursor: pointer;
+background-color: #007bff;
+border-radius: 5px;
+border-color: none;
+margin: 2px;
+
+} */
